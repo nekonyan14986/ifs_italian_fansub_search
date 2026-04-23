@@ -1,5 +1,5 @@
 {
-    "last_update": "2025-04-08",
+    "last_update": "2026-04-23",
     "data": {
         "alive": {
             "name": "Fansub Attivi",
@@ -66,33 +66,6 @@
                     "selected": true
                 },
                 {
-                    "name": "AnimeShinigami",
-                    "short_name": "",
-                    "socials": [{
-                            "type": "web",
-                            "value": "http://animeshinigami.altervista.org/joomla"
-                        },
-                        {
-                            "type": "tg_channel",
-                            "value": "https://t.me/AnimeShinigamiFansub"
-                        },
-                        {
-                            "type": "dailymotion",
-                            "value": "https://www.dailymotion.com/AnimeShinigami"
-                        }
-                    ],
-                    "torrent_sources": [{
-                        "type": "nyaa",
-                        "value": "https://nyaa.si/user/Dhymos75"
-                    }],
-                    "rss_sources": [{
-                        "type": "nyaa",
-                        "value": "https://nyaa.si/?page=rss&u=Dhymos75"
-                    }],
-                    "notes": "",
-                    "selected": true
-                },
-                {
                     "name": "AsianWorld",
                     "short_name": "",
                     "socials": [{
@@ -118,38 +91,6 @@
                     "selected": true
                 },
                 {
-                    "name": "Best Fansub Ever",
-                    "short_name": "BFE",
-                    "socials": [{
-                            "type": "web",
-                            "value": "http://bestfansubever.forumfree.it"
-                        },
-                        {
-                            "type": "facebook",
-                            "value": "https://www.facebook.com/BestFansubEver?fref=ts"
-                        }
-                    ],
-                    "torrent_sources": [{
-                        "type": "nyaa",
-                        "value": "https://nyaa.si/user/BestFansubEver"
-                    }],
-                    "rss_sources": [{
-                            "type": "generic_rss",
-                            "value": "https://bestfansubever.forumfree.it/rss.php?c=874025"
-                        },
-                        {
-                            "type": "generic_rss",
-                            "value": "https://bestfansubever.forumfree.it/rss.php?c=874025&src=tag"
-                        },
-                        {
-                            "type": "nyaa",
-                            "value": "https://nyaa.si/?page=rss&u=BestFansubEver"
-                        }
-                    ],
-                    "notes": "",
-                    "selected": true
-                },
-                {
                     "name": "Beyond The Ataraxia",
                     "short_name": "BTA",
                     "socials": [
@@ -161,74 +102,6 @@
                     "torrent_sources": [],
                     "rss_sources": [],
                     "notes": "Unione di Beyond The Horizon(BTH) e ItAraxia",
-                    "selected": true
-                },
-                {
-                    "name": "BinKanTeam Fansub",
-                    "short_name": "BKT",
-                    "socials": [{
-                            "type": "web",
-                            "value": "http://narutoninja.forumfree.it"
-                        },
-                        {
-                            "type": "facebook",
-                            "value": "https://www.facebook.com/Binkanteam"
-                        },
-                        {
-                            "type": "discord",
-                            "value": "https://discord.gg/nMeBCmn"
-                        },
-                        {
-                            "type": "skype",
-                            "value": "skype:?chat&blob=h89enwvOgSSjAKgc-Nay1R1RBh3acetczIqdhWt8I7eJoZpm0i7mhLAIIzYkFrXD-87UMr_v_CQRZZDZ"
-                        }
-                    ],
-                    "torrent_sources": [{
-                        "type": "nyaa",
-                        "value": "https://nyaa.si/user/kashim"
-                    }],
-                    "rss_sources": [{
-                        "type": "nyaa",
-                        "value": "https://nyaa.si/?page=rss&u=kashim"
-                    }],
-                    "notes": "",
-                    "selected": true
-                },
-                {
-                    "name": "Bleach Anime Manga",
-                    "short_name": "BAM",
-                    "socials": [{
-                            "type": "web",
-                            "value": "https://bam.forumcommunity.net/"
-                        },
-                        {
-                            "type": "facebook",
-                            "value": "https://www.facebook.com/people/BAM-Bleach-Anime-Manga/100067975148201/"
-                        },
-                        {
-                            "type": "tg_channel",
-                            "value": "https://t.me/BAMForum"
-                        },
-                        {
-                            "type": "web",
-                            "value": "https://blog.libero.it/wp/animelovers"
-                        },
-                        {
-                            "type": "web",
-                            "value": "http://www.bleachanimemanga.org"
-                        }
-                    ],
-                    "torrent_sources": [],
-                    "rss_sources": [{
-                        "type": "generic_rss",
-                        "value": "https://bam.forumcommunity.net/rss.php?c=657801"
-                    },
-                    {
-                        "type": "generic_rss",
-                        "value": "https://bam.forumcommunity.net/rss.php?c=657801&src=tag"
-                    }
-                ],
-                    "notes": "",
                     "selected": true
                 },
                 {
@@ -6642,6 +6515,133 @@
                     "socials": [],
                     "torrent_sources": [],
                     "rss_sources": [],
+                    "notes": "",
+                    "selected": true
+                },
+                {
+                    "name": "AnimeShinigami",
+                    "short_name": "",
+                    "socials": [{
+                            "type": "web",
+                            "value": "http://animeshinigami.altervista.org/joomla"
+                        },
+                        {
+                            "type": "tg_channel",
+                            "value": "https://t.me/AnimeShinigamiFansub"
+                        },
+                        {
+                            "type": "dailymotion",
+                            "value": "https://www.dailymotion.com/AnimeShinigami"
+                        }
+                    ],
+                    "torrent_sources": [{
+                        "type": "nyaa",
+                        "value": "https://nyaa.si/user/Dhymos75"
+                    }],
+                    "rss_sources": [{
+                        "type": "nyaa",
+                        "value": "https://nyaa.si/?page=rss&u=Dhymos75"
+                    }],
+                    "notes": "",
+                    "selected": true
+                },
+                {
+                    "name": "Best Fansub Ever",
+                    "short_name": "BFE",
+                    "socials": [{
+                            "type": "web",
+                            "value": "http://bestfansubever.forumfree.it"
+                        },
+                        {
+                            "type": "facebook",
+                            "value": "https://www.facebook.com/BestFansubEver?fref=ts"
+                        }
+                    ],
+                    "torrent_sources": [{
+                        "type": "nyaa",
+                        "value": "https://nyaa.si/user/BestFansubEver"
+                    }],
+                    "rss_sources": [{
+                            "type": "generic_rss",
+                            "value": "https://bestfansubever.forumfree.it/rss.php?c=874025"
+                        },
+                        {
+                            "type": "generic_rss",
+                            "value": "https://bestfansubever.forumfree.it/rss.php?c=874025&src=tag"
+                        },
+                        {
+                            "type": "nyaa",
+                            "value": "https://nyaa.si/?page=rss&u=BestFansubEver"
+                        }
+                    ],
+                    "notes": "",
+                    "selected": true
+                },
+                {
+                    "name": "BinKanTeam Fansub",
+                    "short_name": "BKT",
+                    "socials": [{
+                            "type": "web",
+                            "value": "http://narutoninja.forumfree.it"
+                        },
+                        {
+                            "type": "facebook",
+                            "value": "https://www.facebook.com/Binkanteam"
+                        },
+                        {
+                            "type": "discord",
+                            "value": "https://discord.gg/nMeBCmn"
+                        },
+                        {
+                            "type": "skype",
+                            "value": "skype:?chat&blob=h89enwvOgSSjAKgc-Nay1R1RBh3acetczIqdhWt8I7eJoZpm0i7mhLAIIzYkFrXD-87UMr_v_CQRZZDZ"
+                        }
+                    ],
+                    "torrent_sources": [{
+                        "type": "nyaa",
+                        "value": "https://nyaa.si/user/kashim"
+                    }],
+                    "rss_sources": [{
+                        "type": "nyaa",
+                        "value": "https://nyaa.si/?page=rss&u=kashim"
+                    }],
+                    "notes": "",
+                    "selected": true
+                },
+                {
+                    "name": "Bleach Anime Manga",
+                    "short_name": "BAM",
+                    "socials": [{
+                            "type": "web",
+                            "value": "https://bam.forumcommunity.net/"
+                        },
+                        {
+                            "type": "facebook",
+                            "value": "https://www.facebook.com/people/BAM-Bleach-Anime-Manga/100067975148201/"
+                        },
+                        {
+                            "type": "tg_channel",
+                            "value": "https://t.me/BAMForum"
+                        },
+                        {
+                            "type": "web",
+                            "value": "https://blog.libero.it/wp/animelovers"
+                        },
+                        {
+                            "type": "web",
+                            "value": "http://www.bleachanimemanga.org"
+                        }
+                    ],
+                    "torrent_sources": [],
+                    "rss_sources": [{
+                        "type": "generic_rss",
+                        "value": "https://bam.forumcommunity.net/rss.php?c=657801"
+                    },
+                    {
+                        "type": "generic_rss",
+                        "value": "https://bam.forumcommunity.net/rss.php?c=657801&src=tag"
+                    }
+                ],
                     "notes": "",
                     "selected": true
                 }
